@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mein erstes Bild</title>
+	
+	<style>
+        /* Full-page gradient background */
+        body {
+            margin: 0;
+            height: 100vh;
+            background: linear-gradient(135deg, rgba(84, 255, 175, 0.37), rgba(95, 195, 160, 0.68));
+            font-family: 'Poppins', sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: #054708;
+        }
+
+        /* Big beautiful title */
+        h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            text-shadow: 3px 3px 6px rgba(0,0,0,0.2);
+            letter-spacing: 2px;
+        }
+
+        /* Image styling */
+        img {
+            width: 90%;
+            max-width: 600px;
+            border-radius: 30px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+            transition: transform 0.3s ease;
+        }
+
+        /* Hover effect – image grows a bit */
+        img:hover {
+            transform: scale(1.05);
+        }
+
+        /* Small caption */
+        p {
+            margin-top: 20px;
+            font-size: 1.2rem;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+    <h1>Eine mega süsse Katze</h1>
+	<p>Dieses Bild wird aus dem Internet geladen und direkt im Browser angezeigt!</p>
+    <img src="https://media.istockphoto.com/id/106519096/de/foto/s%C3%BC%C3%9Fe-k%C3%A4tzchen-auf-dem-gr%C3%BCnen-gras.jpg?s=2048x2048&w=is&k=20&c=ViZO_jkUKyQ15u6c1PQHIdoN5_VhWcrVLDJzVh_PHWA=" width="600px" alt=”eine süsse Katze">
+</body>
+</html>
