@@ -1,55 +1,111 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Mein erstes Bild</title>
-	
-	<style>
-        /* Full-page gradient background */
-        body {
-            margin: 0;
-            height: 100vh;
-            background: linear-gradient(135deg, rgba(84, 255, 175, 0.37), rgba(95, 195, 160, 0.68));
-            font-family: 'Poppins', sans-serif;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            color: #054708;
-        }
-
-        /* Big beautiful title */
-        h1 {
-            font-size: 3.5rem;
-            margin-bottom: 20px;
-            text-shadow: 3px 3px 6px rgba(0,0,0,0.2);
-            letter-spacing: 2px;
-        }
-
-        /* Image styling */
-        img {
-            width: 90%;
-            max-width: 600px;
-            border-radius: 30px;
-            box-shadow: 0 20px 40px rgba(0,0,0,0.25);
-            transition: transform 0.3s ease;
-        }
-
-        /* Hover effect – image grows a bit */
-        img:hover {
-            transform: scale(1.05);
-        }
-
-        /* Small caption */
-        p {
-            margin-top: 20px;
-            font-size: 1.2rem;
-            opacity: 0.8;
-        }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>✨ Alyssia's Welt ✨</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&family=Pacifico&display=swap" rel="stylesheet">
 </head>
 <body>
-    <h1>Eine mega süsse Katze</h1>
-	<p>Dieses Bild wird aus dem Internet geladen und direkt im Browser angezeigt!</p>
-    <img src="https://media.istockphoto.com/id/106519096/de/foto/s%C3%BC%C3%9Fe-k%C3%A4tzchen-auf-dem-gr%C3%BCnen-gras.jpg?s=2048x2048&w=is&k=20&c=ViZO_jkUKyQ15u6c1PQHIdoN5_VhWcrVLDJzVh_PHWA=" width="600px" alt=”eine süsse Katze">
+  <!-- Sparkly Header -->
+  <header class="hero">
+    <div class="sparkles">✨</div>
+    <h1>Hi, ich bin  <span class="name">Alyssia</span>! 👋</h1>
+    <p class="tagline">10 Jahre alt • Schweiz 🇨🇭 • die verträumte Sportlerin</p>
+  </header>
+
+  <!-- About Me -->
+  <section class="about">
+    <div class="card">
+      <h2>🌟 Über mich</h2>
+      <p>Ich liebe <strong>Sport</strong>, meiner kleinen Schwester auf den Keks zugehen und ein bisschen Quatsch!  
+        Wir haben einen Kamel artigen Hund namens <strong>Olera</strong> 🐶🐶🐶</p>
+      <img src="assets/mia.jpg" alt="Mia smiling with her cat" class="profile-pic" />
+    </div>
+  </section>
+
+  <!-- My Hobbies -->
+  <section class="hobbies">
+    <h2>🎨 Meine Hobbies sind </h2>
+    <div class="grid">
+      <div class="hobby-card">
+        <img src="assets/alyssia_nach_wettkampf.jpg" />
+        <h3>Badminton</h3>
+        <p>Badminton ist fast wie Tennis, nur das mann in einem kleinerem Feld spielt und mit einem leichterem Schläger!</p>
+      </div>
+      <div class="hobby-card">
+        <img src="assets/horse.jpg" />
+        <h3>Geräteturnen</h3>
+        <p>Geräteturnen ist das mann an einem gerät turnt, die geräte heisen:Reck, Boden, Ring, Sprung und wir haben auch Baren!🐕‍🦺🏅</p>
+      </div>
+      <div class="hobby-card">
+        <img src="assets/youtube.jpg" alt="Filming with phone" />
+        <h3>Jazz</h3>
+        <p>Jazz ist das mann wie eine kombination zwischen "Tanzen und Turnen" macht und ein bisschen "Akrobatik" mitrein mischt!🏃‍♀️🤸‍♀️</p>
+      </div>
+      <div class="hobby-card">
+        <img src="assets/youtube.jpg" alt="Filming with phone" />
+        <h3>Ballet</h3>
+        <p>Ballet ist Tanzen, doch viele glauben das Ballet einfach nur einbisschen Tüdelidü ist, doch in wirklichkeit ist es sehr anschtrengend und die Lererin ist ein bisschen streng!</p>
+      </div>
+      <div class="hobby-card">
+        <img src="assets/youtube.jpg" alt="Filming with phone" />
+        <h3>Wintersport</h3>
+        <p>Im Wintersport gehe ich eigentlich Ski faren aber leztes Jahr war ich snowboarden.In der Schule gehen wir in ein Wintersportlager und ich gehe in die Snowbord Anfänger gruppe, ich freue mich schon sorichtig faren zugehen!🏂❄️</p>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="gallery">
+    <h2>📸 Meine Fotos</h2>
+    <div class="photo-grid">
+      <img src="assets/geburtstag.jpg" alt="Rainbow unicorn drawing" />
+      <img src="assets/adler.jpg" alt="Whiskers sleeping" />
+      <img src="assets/muffins.jpg" alt="Glitter slime" />
+      <img src="assets/pony.jpg" alt="Pony named Luna" />
+      <img src="assets/birthday.jpg" alt="11th birthday cake" />
+      <img src="assets/friends.jpg" alt="With best friends" />
+    </div>
+  </section>
+
+  <!-- Videos -->
+  <section class="videos">
+    <h2>🎥 Meine Videos</h2>
+    <div class="video-grid">
+      <!-- Video 1 -->
+      <div class="video-wrapper">
+        <video controls poster="assets/slime.jpg">
+          <source src="assets/snowboard.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+        <p><strong>How to Make Galaxy Slime 🌌</strong></p>
+      </div>
+
+      <!-- Video 2 -->
+      <div class="video-wrapper">
+        <video controls poster="assets/pony.jpg">
+          <source src="assets/wettkampf_reck_fail.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </source>
+        </video>
+        <p><strong>A Day with Luna 🐴</strong></p>
+      </div>
+    </div>
+
+    <p class="channel-link">
+      <a href="mailto:mia@example.com">📧 Want more? Email me!</a>
+    </p>
+  </section>
+  
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Mia's World • Made with 💖 on GitHub Pages</p>
+    <p>
+      <a href="mailto:mia@example.com">📧 Email</a> • 
+      <a href="https://instagram.com/mia_world" target="_blank">📸 Instagram</a>
+    </p>
+  </footer>
 </body>
 </html>
